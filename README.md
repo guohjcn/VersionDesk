@@ -42,6 +42,7 @@ It supports both **Git** and **SVN**, and it does not lock your repository into 
 - **The version-control essentials are all here.** Commit, update / pull, push, create / switch / merge / delete branches, line-by-line blame, mark conflicts as resolved, create a repository, check out / clone a repository, relocate an SVN working copy—the daily tasks are covered.
 - **Works with the tools you already like.** Keep using Beyond Compare, WinMerge or any external compare / merge tool, opened in its own window when you need it.
 - **Easy on the eyes, day and night.** Light and dark themes are both carefully designed; switching instantly re-skins the main window, dialogs and previews.
+- **Speaks your language.** The interface is available in Simplified Chinese, English, Japanese, French, German, Spanish and Portuguese. Switch any time in Settings > General—no restart needed.
 
 ## Highlights
 
@@ -59,6 +60,7 @@ It supports both **Git** and **SVN**, and it does not lock your repository into 
 | **Create, check out and relocate** | Create a Git repository right inside VersionDesk (optionally with a `.gitignore` template), clone / check out a Git or SVN repository into a chosen folder, or relocate an SVN working copy to a new repository URL. |
 | **Settings and external tools** | Git / SVN paths can be auto-detected or set manually. Compare / merge presets include Beyond Compare, WinMerge and custom tools opened in their own window. Commit identity, auto refresh, history limit and more are configurable too. |
 | **Light and dark themes** | Switch from the View menu or Settings > General. The main window, inspector, scroll bars, preview and dialogs opened later re-skin immediately, and the preference is remembered. |
+| **Seven interface languages** | Simplified Chinese, English, Japanese, French, German, Spanish and Portuguese. Switch in Settings > General and every open window, menu and dialog updates instantly; the choice is remembered. |
 
 ## Screenshots
 
@@ -125,6 +127,9 @@ No. VersionDesk does not modify the system PATH or global Git / SVN configuratio
 
 **Will large or binary files make it hang?**
 The preview tab reads only the first 100 lines and shows a clear notice for binary files. Recently viewed history and previews are cached, so switching back and forth stays smooth.
+
+**Which languages does the interface support?**
+Simplified Chinese, English, Japanese, French, German, Spanish and Portuguese. Choose the language in Settings > General; the interface switches immediately without restarting, and the choice is saved on this computer.
 
 
 ---
